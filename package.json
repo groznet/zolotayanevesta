@@ -1,0 +1,17 @@
+{
+  "name": "zolotayanevesta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт свадебного агентства «Золотая Невеста» — статический сайт (HTML + TailwindCSS).",
+  "scripts": {
+    "build": "node tools/sync-partials.js && node tools/render-catalog.js && tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/main.css --minify",
+    "css": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/main.css --minify",
+    "sync": "node tools/sync-partials.js",
+    "dev": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/main.css --watch",
+    "serve": "python3 -m http.server 4173",
+    "catalog": "node tools/render-catalog.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0"
+  }
+}

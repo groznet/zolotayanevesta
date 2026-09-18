@@ -1,0 +1,252 @@
+{
+  "currency": "RUB",
+  "currencySymbol": "₽",
+  "priceOnRequest": "По запросу",
+  "pricingNote": "Предварительный расчёт доступен для позиций с указанной стоимостью. Цена остальных услуг подтверждается менеджером после заявки.",
+  "meta": {
+    "eventTypes": [
+      { "id": "wedding", "label": "Свадьба" },
+      { "id": "lovestory", "label": "Love Story / предсвадебная съёмка" },
+      { "id": "family", "label": "Семейное торжество" },
+      { "id": "commercial", "label": "Реклама / коммерческая съёмка" },
+      { "id": "other", "label": "Другое" }
+    ],
+    "regions": [
+      { "id": "grozny", "label": "Грозный и Чечня" },
+      { "id": "ingushetia", "label": "Ингушетия" },
+      { "id": "moscow", "label": "Москва" },
+      { "id": "russia", "label": "Другой регион России" },
+      { "id": "abroad", "label": "За рубежом" }
+    ],
+    "guestRanges": [
+      { "id": "u100", "label": "До 100 гостей" },
+      { "id": "100-300", "label": "100–300 гостей" },
+      { "id": "300-600", "label": "300–600 гостей" },
+      { "id": "600plus", "label": "Более 600 гостей" },
+      { "id": "unknown", "label": "Пока не знаю" }
+    ]
+  },
+  "categories": [
+    {
+      "id": "photo-video",
+      "title": "Фото и видео",
+      "icon": "camera",
+      "primary": true,
+      "summary": "Основное направление студии: съёмка, монтаж и готовые материалы о вашем дне.",
+      "services": [
+        {
+          "id": "photo",
+          "title": "Фотосъёмка",
+          "featured": true,
+          "description": "Профессиональная свадебная фотография с вниманием к свету, эмоциям и деталям дня.",
+          "basePrice": null,
+          "options": [
+            {
+              "id": "photo-scope",
+              "type": "checkbox",
+              "label": "Что снимаем",
+              "hint": "Можно выбрать несколько этапов дня.",
+              "choices": [
+                { "id": "ceremony", "label": "Церемония", "price": null },
+                { "id": "walk", "label": "Прогулка", "price": null },
+                { "id": "banquet", "label": "Банкет", "price": null }
+              ]
+            },
+            {
+              "id": "photo-duration",
+              "type": "radio",
+              "label": "Продолжительность съёмки",
+              "choices": [
+                { "id": "half", "label": "До 5 часов", "price": null },
+                { "id": "full", "label": "Полный день", "price": null },
+                { "id": "two-days", "label": "Два дня", "price": null }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "title": "Видеосъёмка",
+          "featured": true,
+          "description": "Кинематографичная съёмка церемонии, прогулки и банкета с естественным звуком и монтажом.",
+          "basePrice": null,
+          "options": [
+            {
+              "id": "video-scope",
+              "type": "checkbox",
+              "label": "Что снимаем",
+              "hint": "Можно выбрать несколько этапов дня.",
+              "choices": [
+                { "id": "ceremony", "label": "Церемония", "price": null },
+                { "id": "walk", "label": "Прогулка", "price": null },
+                { "id": "banquet", "label": "Банкет", "price": null }
+              ]
+            },
+            {
+              "id": "video-duration",
+              "type": "radio",
+              "label": "Продолжительность съёмки",
+              "choices": [
+                { "id": "half", "label": "До 5 часов", "price": null },
+                { "id": "full", "label": "Полный день", "price": null },
+                { "id": "two-days", "label": "Два дня", "price": null }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lovestory",
+          "title": "Love Story",
+          "featured": true,
+          "description": "Романтическая предсвадебная съёмка для пары — история ваших отношений в кадре.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "aerial",
+          "title": "Аэросъёмка",
+          "featured": true,
+          "description": "Дроны и воздушные ракурсы для масштабных и выразительных кадров торжества.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "crane",
+          "title": "Съёмка с крана",
+          "description": "Плавные вертикальные и горизонтальные движения камеры для эффектных сцен.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "sde",
+          "title": "SDE / ролик дня",
+          "featured": true,
+          "description": "Same Day Edit — короткий фильм о свадьбе, готовый уже в день торжества.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "interviewer",
+          "title": "Свадебный интервьюер",
+          "description": "Тёплые интервью с гостями и молодожёнами — живые воспоминания навсегда.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "livestream",
+          "title": "Трансляция свадьбы",
+          "description": "Онлайн-трансляция для родственников и друзей, которые не смогли присутствовать.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "photobook",
+          "title": "Фотокнига",
+          "featured": true,
+          "description": "Премиальная фотокнига с профессиональной вёрсткой и качественной печатью.",
+          "basePrice": null,
+          "options": [
+            {
+              "id": "photobook-copies",
+              "type": "counter",
+              "label": "Количество экземпляров",
+              "min": 1,
+              "max": 20,
+              "default": 1,
+              "unitPrice": null
+            }
+          ]
+        },
+        {
+          "id": "ai-video",
+          "title": "ИИ-ролик для свадьбы",
+          "description": "Современный видеоролик с элементами генеративного монтажа и стилизации.",
+          "basePrice": null,
+          "options": []
+        },
+        {
+          "id": "director",
+          "title": "Режиссёр-постановщик",
+          "description": "Профессиональная постановка ключевых моментов дня для гармоничного визуального ряда.",
+          "basePrice": null,
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "hosts",
+      "title": "Ведущие и развлечения",
+      "icon": "mic",
+      "summary": "Атмосфера и ритм праздника.",
+      "services": [
+        { "id": "host", "title": "Ведущий", "description": "Опытный ведущий, который создаёт атмосферу и держит ритм праздника.", "basePrice": null, "options": [] },
+        { "id": "dj", "title": "DJ", "description": "Музыкальное сопровождение под настроение пары и гостей.", "basePrice": null, "options": [] },
+        { "id": "artists", "title": "Артисты", "description": "Вокалисты, музыканты и артисты для живых выступлений.", "basePrice": null, "options": [] },
+        { "id": "show-program", "title": "Шоу-программа", "description": "Готовые и индивидуальные шоу-номера под формат вашей свадьбы.", "basePrice": null, "options": [] }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Транспорт",
+      "icon": "car",
+      "summary": "Передвижение пары и гостей в день торжества.",
+      "services": [
+        { "id": "wedding-car", "title": "Автомобиль для молодожёнов", "description": "Элегантный автомобиль для пары в день свадьбы.", "basePrice": null, "options": [] },
+        {
+          "id": "motorcade",
+          "title": "Свадебный кортеж",
+          "description": "Организованный кортеж для торжественного выезда.",
+          "basePrice": null,
+          "options": [
+            { "id": "motorcade-cars", "type": "counter", "label": "Количество автомобилей", "min": 1, "max": 30, "default": 3, "unitPrice": null }
+          ]
+        },
+        { "id": "guest-transfer", "title": "Трансфер гостей", "description": "Комфортный трансфер гостей между локациями.", "basePrice": null, "options": [] }
+      ]
+    },
+    {
+      "id": "decor",
+      "title": "Оформление",
+      "icon": "flower",
+      "summary": "Визуальный стиль площадки.",
+      "services": [
+        { "id": "decoration", "title": "Оформление свадьбы", "description": "Комплексное декорирование пространства в едином стиле.", "basePrice": null, "options": [] },
+        { "id": "photozone", "title": "Фотозона", "description": "Стильная фотозона для гостей и памятных кадров.", "basePrice": null, "options": [] },
+        { "id": "flowers", "title": "Цветочное оформление", "description": "Букеты, композиции и флористика под концепцию дня.", "basePrice": null, "options": [] }
+      ]
+    },
+    {
+      "id": "banquet",
+      "title": "Банкет",
+      "icon": "plate",
+      "summary": "Угощение для гостей.",
+      "services": [
+        { "id": "banquet", "title": "Банкет", "description": "Организация банкета с учётом предпочтений пары и количества гостей.", "basePrice": null, "options": [] },
+        { "id": "buffet", "title": "Фуршет", "description": "Лёгкий формат угощения для welcome-зоны или всего вечера.", "basePrice": null, "options": [] },
+        { "id": "cake", "title": "Свадебный торт", "description": "Авторский торт под стиль и вкус молодожёнов.", "basePrice": null, "options": [] }
+      ]
+    },
+    {
+      "id": "show",
+      "title": "Шоу и спецэффекты",
+      "icon": "sparkles",
+      "summary": "Яркие акценты вечера.",
+      "services": [
+        { "id": "fireworks", "title": "Фейерверк", "description": "Безопасный и зрелищный фейерверк в финале дня.", "basePrice": null, "options": [] },
+        { "id": "fire-show", "title": "Огненное шоу", "description": "Огненные номера от профессиональных артистов.", "basePrice": null, "options": [] },
+        { "id": "light-show", "title": "Световое шоу", "description": "Световые инсталляции и динамичное освещение площадки.", "basePrice": null, "options": [] },
+        { "id": "special-effects", "title": "Спецэффекты", "description": "Дым, конфетти, холодные фонтаны и другие эффекты.", "basePrice": null, "options": [] }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "Организация",
+      "icon": "clipboard",
+      "summary": "Сопровождение и контроль всего дня.",
+      "services": [
+        { "id": "turnkey", "title": "Свадьба под ключ", "featured": true, "description": "Полное сопровождение от концепции до завершения праздника.", "basePrice": null, "options": [] },
+        { "id": "coordination", "title": "Координация свадебного дня", "description": "Контроль тайминга, подрядчиков и гостей в день торжества.", "basePrice": null, "options": [] }
+      ]
+    }
+  ]
+}

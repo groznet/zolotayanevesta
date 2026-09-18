@@ -1,0 +1,14 @@
+{
+  "note": "Замените placeholder-файлы в assets/images/portfolio/ на реальные фотографии (.jpg/.webp) и обновите поля image/alt. Для видеоработ укажите ссылку в поле videoUrl.",
+  "items": [
+    { "id": "p1", "title": "Свадебная фотосъёмка", "service": "Фотосъёмка", "category": "photo", "image": "/assets/images/portfolio/placeholder-01.svg", "alt": "Пример свадебной фотосъёмки — Золотая Невеста, Грозный", "orientation": "portrait" },
+    { "id": "p2", "title": "Церемония", "service": "Видеосъёмка", "category": "video", "image": "/assets/images/portfolio/placeholder-02.svg", "alt": "Кадр из свадебного видео церемонии", "orientation": "landscape" },
+    { "id": "p3", "title": "Love Story", "service": "Love Story", "category": "photo", "image": "/assets/images/portfolio/placeholder-03.svg", "alt": "Пример предсвадебной съёмки Love Story", "orientation": "landscape" },
+    { "id": "p4", "title": "Аэросъёмка торжества", "service": "Аэросъёмка", "category": "video", "image": "/assets/images/portfolio/placeholder-04.svg", "alt": "Кадр аэросъёмки свадебного торжества", "orientation": "landscape" },
+    { "id": "p5", "title": "Прогулка", "service": "Фотосъёмка", "category": "photo", "image": "/assets/images/portfolio/placeholder-05.svg", "alt": "Свадебная фотосъёмка на прогулке", "orientation": "portrait" },
+    { "id": "p6", "title": "SDE — ролик дня", "service": "SDE / ролик дня", "category": "video", "image": "/assets/images/portfolio/placeholder-06.svg", "alt": "Кадр из Same Day Edit ролика", "orientation": "landscape" },
+    { "id": "p7", "title": "Банкет", "service": "Видеосъёмка", "category": "video", "image": "/assets/images/portfolio/placeholder-07.svg", "alt": "Съёмка свадебного банкета", "orientation": "portrait" },
+    { "id": "p8", "title": "Детали дня", "service": "Фотосъёмка", "category": "photo", "image": "/assets/images/portfolio/placeholder-08.svg", "alt": "Детали свадебного дня — фотосъёмка", "orientation": "landscape" },
+    { "id": "p9", "title": "Фотокнига", "service": "Фотокнига", "category": "print", "image": "/assets/images/portfolio/placeholder-09.svg", "alt": "Премиальная свадебная фотокнига", "orientation": "landscape" }
+  ]
+}

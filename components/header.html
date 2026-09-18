@@ -1,0 +1,71 @@
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-line" data-site-header>
+  <div class="container-page">
+    <div class="flex items-center justify-between gap-4 h-16 lg:h-20">
+
+      <a href="/" class="flex items-center gap-2.5 shrink-0 min-h-11" aria-label="Золотая Невеста — на главную">
+        <svg class="w-8 h-8 lg:w-9 lg:h-9" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="14.5" stroke="#1e40af" stroke-width="1.6"/>
+          <circle cx="20" cy="20" r="8.5" stroke="#f59e0b" stroke-width="1.6"/>
+          <circle cx="20" cy="5.5" r="2.2" fill="#f59e0b"/>
+        </svg>
+        <span class="font-heading font-semibold leading-tight text-[0.95rem] lg:text-base tracking-tight">
+          Золотая&nbsp;Невеста
+          <span class="block text-[0.6rem] lg:text-[0.65rem] font-body font-medium tracking-[0.16em] uppercase text-secondary">Свадебное агентство</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Основная навигация">
+        <a href="/services/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">Услуги</a>
+        <a href="/portfolio/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">Портфолио</a>
+        <a href="/about/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">О нас</a>
+        <a href="/testimonials/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">Отзывы</a>
+        <a href="/blog/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">Блог</a>
+        <a href="/faq/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">FAQ</a>
+        <a href="/contact/" class="nav-link px-3 py-2 text-sm font-medium text-ink-muted hover:text-primary rounded-md transition-colors">Контакты</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="tel:+79286993391" class="hidden md:inline-flex items-center gap-2 px-3 py-2 text-sm font-semibold text-ink hover:text-primary transition-colors" aria-label="Позвонить: +7 928 699-33-91">
+          <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.5 11.5 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15C7.82 18 2 12.18 2 5V3.5z"/></svg>
+          <span class="whitespace-nowrap">+7 928 699-33-91</span>
+        </a>
+        <a href="/booking/" class="btn btn-primary btn-sm hidden sm:inline-flex">
+          <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6 2a1 1 0 011 1v1h6V3a1 1 0 112 0v1h.5A2.5 2.5 0 0118 6.5v9A2.5 2.5 0 0115.5 18h-11A2.5 2.5 0 012 15.5v-9A2.5 2.5 0 014.5 4H5V3a1 1 0 011-1zM4 8v7.5c0 .28.22.5.5.5h11a.5.5 0 00.5-.5V8H4z"/></svg>
+          Рассчитать
+        </a>
+
+        <button type="button" class="lg:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 rounded-md text-ink hover:bg-surface transition-colors"
+                data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+          <svg class="w-6 h-6" data-nav-icon-open viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="w-6 h-6 hidden" data-nav-icon-close viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-nav" class="lg:hidden hidden border-t border-line bg-white" data-nav-panel>
+    <div class="container-page py-4">
+      <nav class="grid gap-0.5" aria-label="Мобильная навигация">
+        <a href="/services/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">Услуги</a>
+        <a href="/portfolio/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">Портфолио</a>
+        <a href="/about/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">О нас</a>
+        <a href="/testimonials/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">Отзывы</a>
+        <a href="/blog/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">Блог</a>
+        <a href="/faq/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">FAQ</a>
+        <a href="/contact/" class="nav-link flex items-center min-h-12 px-3 rounded-lg text-[0.95rem] font-medium text-ink hover:bg-surface transition-colors">Контакты</a>
+      </nav>
+      <div class="mt-4 pt-4 border-t border-line grid gap-2">
+        <a href="/booking/" class="btn btn-primary btn-block">
+          <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6 2a1 1 0 011 1v1h6V3a1 1 0 112 0v1h.5A2.5 2.5 0 0118 6.5v9A2.5 2.5 0 0115.5 18h-11A2.5 2.5 0 012 15.5v-9A2.5 2.5 0 014.5 4H5V3a1 1 0 011-1zM4 8v7.5c0 .28.22.5.5.5h11a.5.5 0 00.5-.5V8H4z"/></svg>
+          Рассчитать стоимость
+        </a>
+        <a href="tel:+79286993391" class="btn btn-outline btn-block">
+          <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.5 11.5 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15C7.82 18 2 12.18 2 5V3.5z"/></svg>
+          +7 928 699-33-91
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
